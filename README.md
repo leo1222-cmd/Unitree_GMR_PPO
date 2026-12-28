@@ -3,6 +3,8 @@
 
 
 ## 使用MuJoco导入xml文件
+
+打开mujoco和导入方法：
 ```bash
 conda activate gmr
 
