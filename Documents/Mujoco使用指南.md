@@ -14,6 +14,7 @@ conda create -n mujoco python=3.10 -y
 conda activate mujoco
 
 pip install mujoco
+
 清华镜像安装
 pip install mujoco==3.17.0 -i https://pypi.tuna.tsinghua.edu.cn/simple
 
@@ -29,16 +30,21 @@ python -m mujoco.viewer
 这种方式可以直接运行独立的仿真程序，无需每次激活Conda环境。下载官方的Mujoco并解压：
 ```bash
 启动独立版MuJoCo：
+
 cd ~/Software/mujoco-3.17.0/bin
+
 ./simulate
 
 直接加载你的G1机器人：
 ~/Software/mujoco-3.17.0/bin/simulate \
+
     ~/zyh/GMR/assets/unitree_g1/g1_mocap_29dof.xml
 
 使用RTX 5080独显启动：
 __NV_PRIME_RENDER_OFFLOAD=1 \
+
 __GLX_VENDOR_LIBRARY_NAME=nvidia \
+
 ~/Software/mujoco-3.17.0/bin/simulate
 ```
 
